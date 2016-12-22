@@ -1,1 +1,1 @@
-1. ［nginx 目录结构］(http://www.nginx.com)
+1.[nginx目录结构](http://www.nginx.com)
